@@ -1,9 +1,7 @@
 #include <Arduino.h>
 #include <ESP8266WiFi.h>
 #include <ESP8266WebServer.h>
-
-const char* SSID = "Urs";
-const char* PASSWORD = "urs20192018";
+#include "secrets.h"
 
 ESP8266WebServer server(80);
 float latestTemp = 0.0;
